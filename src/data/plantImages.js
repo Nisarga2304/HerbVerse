@@ -1,0 +1,26 @@
+// src/data/plantImages.js
+export const plantImages = {
+  Tulsi: "/images/tulsi.jpg",
+  AloeVera: "/images/aloe_vera.jpg",
+  Neem: "/images/neem.jpg",
+  Turmeric: "/images/turmeric.jpg",
+  Ginger: "/images/ginger.jpg",
+  Garlic: "/images/garlic.jpg",
+  Amla: "/images/amla.jpg",
+  Hibiscus: "/images/hibiscus.jpg",
+  Arjuna: "/images/arjuna.jpg",
+  Spinach: "/images/spinach.jpg",
+  Moringa: "/images/moringa.jpg",
+  Peppermint: "/images/peppermint.jpg",
+  Chamomile: "/images/chamomile.jpg",
+  Ashwagandha: "/images/ashwagandha.jpg",
+  Fenugreek: "/images/fenugreek.jpg",
+  Giloy: "/images/giloy.jpg",
+  Eucalyptus: "/images/eucalyptus.jpg",
+  Licorice: "/images/licorice.jpg",
+  Honey: "/images/honey.jpg",
+  Lemon: "/images/lemon.jpg",
+  Mint: "/images/mint.jpg",
+  Cucumber: "/images/cucumber.jpg",
+  // add more as you go
+};
